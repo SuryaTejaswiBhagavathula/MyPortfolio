@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surya Tejaswi | Entry-Level Product Manager Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for the Inter font and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#0F172A', // Slate 900
+                        'accent': '#10B981', // Emerald 500
+                        'secondary': '#F1F5F9', // Slate 100
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+        </script>
+    <style>
+        /* Base styles for a clean, professional look */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F1F5F9; /* Use secondary color for background */
+            color: #0F172A;
+        }
+        /* Custom scroll behavior for smooth navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Style for the case study summary cards */
+        .case-study-card {
+            transition: all 0.3s ease;
+        }
+        .case-study-card:hover {
+            transform: translateY(-4px);
+            /* Applying shadow based on the primary accent color (#10B981) for a unified look */
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.2), 0 4px 6px -2px rgba(16, 185, 129, 0.1);
+        }
+        /* Simple icon styling for visual consistency */
+        .icon-lg {
+            width: 2rem;
+            height: 2rem;
+        }
+        /* Utility for displaying key metrics clearly */
+        .metric-box {
+            @apply p-4 bg-gray-50 border border-gray-200 rounded-lg shadow-inner text-center;
+        }
+        /* Custom Timeline styling */
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 0.25rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #CBD5E1; /* Slate 300 */
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.25rem;
+            width: 0.75rem;
+            height: 0.75rem;
+            border-radius: 50%;
+            background-color: #10B981; /* Accent */
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 3px #10B981;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar (Fixed for easy access) -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <div class="flex-shrink-0">
+                    <a href="#hero" class="text-xl font-extrabold text-primary">Surya Tejaswi <span class="text-accent font-light">| PM</span></a>
+                </div>
+                <!-- Desktop Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#about" class="text-primary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">About</a>
+                    <a href="#projects" class="text-primary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Projects</a>
+                    <a href="#experience" class="text-primary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Experience</a>
+                    <a href="#skills" class="text-primary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Skills</a>
+                    <a href="#certifications" class="text-primary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Certifications</a>
+                    <a href="#contact" class="text-black bg-accent hover:bg-emerald-600 px-4 py-2 rounded-full text-sm font-medium transition duration-150 ease-in-out shadow-lg">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-4">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="py-16 md:py-24 bg-white border-b-4 border-accent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between">
+                <!-- Text Content -->
+                <div class="md:w-3/5 space-y-6 text-center md:text-left">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+                        Hi, I'm <span class="text-accent">Surya Tejaswi</span>.
+                    </h1>
+                    <p class="text-2xl text-gray-700 font-medium">
+                        Aspiring Product Manager | <span class="font-semibold">User Empathy & Data-Driven Execution</span>
+                    </p>
+                    <p class="text-lg text-gray-500 max-w-xl">
+                        I focus on turning complex user problems into simple, high-impact product features. See how I apply structured thinking and rigorous analysis to build solutions that drive measurable growth.
+                    </p>
+                    <!-- CTA Button -->
+                    <a href="#projects" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-white bg-accent hover:bg-emerald-600 md:py-4 md:text-lg md:px-10 shadow-xl transition duration-300 transform hover:scale-105">
+                        View My Case Studies
+                    </a>
+                </div>
+     
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="py-16 bg-secondary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-10 border-b-2 border-accent inline-block pb-1">My PM Journey</h2>
+                <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl space-y-6">
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Aspiring Product Manager with a solid foundation in data analysis and quality assurance, passionate about solving customer challenges through user-centric product development. Currently enhancing skills through product management and AI certifications. Experienced in Agile methodologies and cross-functional collaboration, with strong analytical and communication abilities.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+                        <!-- Key Attribute 1: Strategic Thinker -->
+                        <div class="flex items-start space-x-4">
+                            <svg class="icon-lg text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-primary">Strategic Thinker</h3>
+                                <p class="text-gray-500 text-sm">Translating market trends into actionable product strategies.</p>
+                            </div>
+                        </div>
+                        <!-- Key Attribute 2: Data-Driven -->
+                        <div class="flex items-start space-x-4">
+                            <svg class="icon-lg text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.95 9.95 0 0112 3c5.522 0 10 4.477 10 10 0 2.236-.753 4.331-2.043 6l-3.236-3.236a2 2 0 00-2.828 0l-3.236 3.236c-.198-.198-.388-.403-.574-.622L5.055 17c-2.268-2.316-3.003-5.286-2.29-8.155A9.95 9.95 0 0112 3c-1.2 0-2.378.225-3.486.643L11 3.055z"></path></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-primary">Analytical Mindset</h3>
+                                <p class="text-gray-500 text-sm">Obsessed with defining success metrics and validating hypotheses.</p>
+                            </div>
+                        </div>
+                        <!-- Key Attribute 3: User Focus -->
+                        <div class="flex items-start space-x-4">
+                            <svg class="icon-lg text-accent flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-primary">User Champion</h3>
+                                <p class="text-gray-500 text-sm">Translating qualitative research into prioritized backlog items.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Projects/Case Studies Section (The most important part) -->
+        <section id="projects" class="py-16 md:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-10 border-b-2 border-accent inline-block pb-1">Featured Case Studies</h2>
+                <p class="text-lg text-gray-500 text-center max-w-2xl mx-auto mb-12">
+                    Showcasing how I apply structured thinking, rigorous analysis, and responsible AI principles to solve complex user challenges.
+                </p>
+
+                <!-- Case Study 1: Nike SNKRS App Turnaround -->
+                <div class="case-study-card bg-white p-6 md:p-10 rounded-xl shadow-xl mb-12 border-l-4 border-accent">
+                    <span class="text-sm font-bold uppercase tracking-widest text-accent">Case Study 1 | Product Reliability & UX Overhaul</span>
+                    <h3 class="text-2xl md:text-3xl font-bold text-primary mt-2 mb-4">
+                        Nike SNKRS App Turnaround: Restoring Trust and Reliability
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Nike’s SNKRS app was experiencing significant failures during high-demand drops (app crashes, checkout errors, unfair purchase experiences). This project outlines a structured strategy to address the core problem of **low reliability and eroded user trust**, critical for a platform built on exclusivity and urgency.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Problem & Hypothesis (Summary) -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <h4 class="text-xl font-semibold text-accent mb-2">Problem Statement & User Need (JTBD)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>**Core Problem:** App crashes, checkout failures, and perceived unfairness during drops led to missed sales and brand erosion.</li>
+                                <li>**User Need (JTBD):** "When trying to buy limited-edition sneakers, help me access and purchase fairly and quickly, so I don’t miss out."</li>
+                                <li>**Key Deliverables:** Roadmap based on RICE, User Journey Map, Problem/Solution Hypotheses.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Roadmap & Validation (Summary) -->
+                        <div class="bg-accent/10 p-6 rounded-lg border border-accent/30">
+                            <h4 class="text-xl font-semibold text-accent mb-3">Roadmap & Validation (RICE-Based)</h4>
+                            <p class="text-gray-700 mb-4">The roadmap prioritized **Backend Stability**, **Virtual Queue**, and **Simplified Checkout** (highest RICE scores) to quickly restore the user experience.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="metric-box">
+                                    <p class="text-3xl font-bold text-primary">Q1 Focus</p>
+                                    <p class="text-sm text-gray-500">Backend Stability, Virtual Queue (Highest RICE)</p>
+                                </div>
+                                <div class="metric-box">
+                                    <p class="text-3xl font-bold text-primary">Validation</p>
+                                    <p class="text-sm text-gray-500">A/B Tests, App Analytics, NPS increase, Drop Failure Rate decrease.</p>
+                                </div>
+                                <div class="metric-box">
+                                    <p class="text-3xl font-bold text-primary">Desired Impact</p>
+                                    <p class="text-sm text-gray-500">Increased Brand Loyalty & Reduction in Cart Abandonment.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- View Details Button -->
+                    <div class="mt-8 text-center">
+                        <button id="open-snkrs-modal" class="inline-flex items-center justify-center px-6 py-2 border border-transparent text-base font-medium rounded-full text-white bg-primary hover:bg-slate-700 transition duration-300 shadow-lg transform hover:scale-105">
+                            View Full Case Study Details
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Case Study 2: Quick Trip Planner (AI Product) -->
+                <div class="case-study-card bg-white p-6 md:p-10 rounded-xl shadow-xl mb-12 border-l-4 border-blue-600">
+                    <span class="text-sm font-bold uppercase tracking-widest text-blue-600">Case Study 2 | Generative AI & Product Strategy</span>
+                    <h3 class="text-2xl md:text-3xl font-bold text-primary mt-2 mb-4">
+                        Quick Trip Planner: Delightful Travel Planning for Gen-Z
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        An AI-powered travel copilot designed to provide highly personalized, spontaneous, and budget-conscious itineraries for Gen-Z users in seconds. This project focuses on **defining domain-specific metrics, mitigating AI risks, and leveraging fine-tuning** for a high-quality product experience.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Goals & Guardrails (Summary) -->
+                        <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                            <h4 class="text-xl font-semibold text-blue-800 mb-2">Defined Goals & Guardrails</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>**Goal:** To provide a delightful travel planning experience for Gen-Z users.</li>
+                                <li>**Key Guardrail:** Hallucination Rate must be **less than 2%** to maintain user trust.</li>
+                                <li>**Core Metric:** Side-by-Side (SxS) Win Rate must be **70% or more** against a baseline.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Technical Strategy (Summary) -->
+                        <div class="bg-blue-100 p-6 rounded-lg border border-blue-300">
+                            <h4 class="text-xl font-semibold text-blue-800 mb-3">Technical & Data Strategy</h4>
+                            <p class="text-gray-700 mb-4">The strategy involves fine-tuning a foundational LLM on curated data, emphasizing speed and domain knowledge.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Tokenization</p>
+                                    <p class="text-sm text-gray-500">BPE (Byte-Pair Encoding) for terms like "Goa" and "50k."</p>
+                                </div>
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Latency</p>
+                                    <p class="text-sm text-gray-500">Target response time: **Under 1.5 seconds** (First Token).</p>
+                                </div>
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Feedback</p>
+                                    <p class="text-sm text-gray-500">Continuous Human-in-the-Loop learning (Thumbs up/down).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- View Details Button -->
+                    <div class="mt-8 text-center">
+                        <button id="open-tripplanner-modal" class="inline-flex items-center justify-center px-6 py-2 border border-transparent text-base font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-lg transform hover:scale-105">
+                            View Full Case Study Details
+                        </button>
+                    </div>
+
+                </div>
+                
+                <!-- Case Study 3: ReelRocket (NEW AI Product) -->
+                <div class="case-study-card bg-white p-6 md:p-10 rounded-xl shadow-xl mb-12 border-l-4 border-indigo-600">
+                    <span class="text-sm font-bold uppercase tracking-widest text-indigo-600">Case Study 3 | AI, Localization & Emerging Markets</span>
+                    <h3 class="text-2xl md:text-3xl font-bold text-primary mt-2 mb-4">
+                        ReelRocket: AI Reel Coach for Micro-Businesses in India
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        An AI-powered co-pilot for the 40M+ solopreneurs in India who lack the time, skill, or confidence to create high-quality Instagram Reels. This project outlines the strategy to achieve **product-market fit through localization (Hindi, Hinglish)** and a strong monetization model, targeting a $\sim\$1.4\text{M}$ ARR in Year 1.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Problem & Solution (Summary) -->
+                        <div class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                            <h4 class="text-xl font-semibold text-indigo-800 mb-2">Problem Statement & Solution</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>**Core Problem:** Small business owners can't consistently create high-quality Instagram Reels due to skill/time constraints.</li>
+                                <li>**Solution:** ReelRocket generates trending scripts, auto-edits product photos with voiceover/music, and schedules posts.</li>
+                                <li>**Localization:** Essential support for **Hindi, Hinglish, and English** scripts.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Metrics & Monetization (Summary) -->
+                        <div class="bg-indigo-100 p-6 rounded-lg border border-indigo-300">
+                            <h4 class="text-xl font-semibold text-indigo-800 mb-3">Metrics & Financial Strategy</h4>
+                            <p class="text-gray-700 mb-4">The focus is on driving business growth and consistency for the users.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Target ARR</p>
+                                    <p class="text-sm text-gray-500">$\sim\$1.4\text{M}$ (12 Cr) in Year 1.</p>
+                                </div>
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Core KPI</p>
+                                    <p class="text-sm text-gray-500">Boost reel consistency/engagement by **$3\times$**.</p>
+                                </div>
+                                <div class="metric-box bg-white">
+                                    <p class="text-3xl font-bold text-primary">Monetization</p>
+                                    <p class="text-sm text-gray-500">Freemium: Paid tier for unlimited reels (₹$499/\text{month}$).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- View Details Button -->
+                    <div class="mt-8 text-center">
+                        <button id="open-reelrocket-modal" class="inline-flex items-center justify-center px-6 py-2 border border-transparent text-base font-medium rounded-full text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 shadow-lg transform hover:scale-105">
+                            View Full Case Study Details
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Experience Timeline Section -->
+        <section id="experience" class="py-16 md:py-20 bg-secondary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-10 border-b-2 border-accent inline-block pb-1">Professional History & Education</h2>
+
+                <div class="max-w-3xl mx-auto">
+
+                    <!-- Experience Item 2: Previous Role/Education -->
+                    <div class="timeline-item bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <p class="text-sm font-semibold text-accent mb-1">Oct 2021 - Present</p>
+                        <h3 class="text-xl font-bold text-primary">QA Engineer Analyst</h3>
+                        <p class="text-gray-700 font-medium">Accenture Prvt Lmtd | Hybrid</p>
+                        <ul class="list-disc list-outside ml-5 mt-2 text-gray-600 text-sm space-y-1">
+                            <li>Conducted comprehensive quality assurance audits and operational compliance checks on digital products, ensuring adherence to defined processes and data accuracy throughout project lifecycles.​</li>
+                            <li>Collaborated closely with cross-functional Agile teams, participating in sprint planning, stand-ups, and retrospectives to deliver high-quality releases within tight timelines.​</li>
+                            <li>Designed and executed manual test scenarios and test cases, validating new features and bug fixes across multiple product modules.​</li>
+                            <li>Created detailed test suites and regression packs for recurring testing cycles, improving test coverage and ensuring consistency across releases.​</li>
+                            <li>Performed API testing using tools and custom scripts to evaluate endpoints, validate payloads, and ensure correct integrations between backend systems.​</li>
+                            <li>Developed and maintained documentation of business processes, testing procedures, and operational knowledge bases, supporting team learning and process standardization.​</li>
+                            <li>Built SQL queries for data analysis and reporting, extracting key metrics that inform product decisions and stakeholder communications.​</li>
+                            <li>Delivered feedback and coaching to peers, facilitating improved performance and knowledge sharing within the team.​</li>
+                            <li>Monitored SLA compliance, tracked incidents, and reported progress to leads and clients, driving process improvement initiatives.​</li>
+                            <li>Acted as a point of escalation for process and testing issues, resolving queries efficiently and maintaining high client satisfaction.​</li>
+                            <li>Demonstrated high attention to detail, analytical problem-solving, stakeholder management, and customer empathy, essential for entry-level product management.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Item 3: Education -->
+                    <div class="timeline-item bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <p class="text-sm font-semibold text-accent mb-1">2015 - 2018</p>
+                        <h3 class="text-xl font-bold text-primary">B.S. in Computer Science | 75%</h3>
+                        <p class="text-gray-700 font-medium">SDMSMK | Krishna University | Vijayawada, Andhra Pradesh, India</p>
+
+                    </div>
+                    <div class="timeline-item bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <p class="text-sm font-semibold text-accent mb-1">2018 - 2021</p>
+                        <h3 class="text-xl font-bold text-primary">Master of Computer Applications | 89%</h3>
+                        <p class="text-gray-700 font-medium">VR Siddhartha Engineering College | JUNTU-K | Vijayawada, Andhra Pradesh, India</p>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Skills & Tools Section -->
+        <section id="skills" class="py-16 bg-white border-t border-gray-300">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-10 border-b-2 border-accent inline-block pb-1">Core PM Competencies</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <!-- Skill Area 1: Product Strategy -->
+                    <div class="bg-secondary p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <svg class="icon-lg text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3m2-4v4h-2m-2-4v4h-2m-2-4v4h-2M15 12h2M7 12h2m4 0h2M12 9V7m0 2h.01M12 9v2m0-2h.01M12 12V9m0 0h.01M12 12v3m0 0h.01M12 15V12m0 0h.01M12 15v3m0 0h.01"></path></svg>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Strategy & Discovery</h3>
+                        <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                            <li>Market Analysis (TAM/SAM/SOM)</li>
+                            <li>Competitive Analysis & Teardowns</li>
+                            <li>Vision & Goal Setting (OKRs)</li>
+                            <li>Stakeholder Management</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Area 2: Execution & Delivery -->
+                    <div class="bg-secondary p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <svg class="icon-lg text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Execution & Delivery</h3>
+                        <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                            <li>Agile Methodologies (Scrum/Kanban)</li>
+                            <li>PRD Creation & User Stories</li>
+                            <li>Roadmapping & Prioritization (RICE)</li>
+                            <li>Jira, Asana, Confluence</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Area 3: Data & Analysis -->
+                    <div class="bg-secondary p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <svg class="icon-lg text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l2 2 4-4m5 4h.01M17 10h.01M17 14h.01M12 4v16m6-12h2m-2 4h2M4 8h2m-2 4h2m-2 4h2M17 19H7a4 4 0 01-4-4V9a4 4 0 014-4h10a4 4 0 014 4v6a4 4 0 01-4 4z"></path></svg>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Data & Measurement</h3>
+                        <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                            <li>A/B Testing & Experimentation</li>
+                            <li>SQL & Mixpanel (Analytics Tools)</li>
+                            <li>Funnel Analysis & Metric Definition</li>
+                            <li>Measuring KPIs (AARRR Funnel)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Area 4: UX & Design -->
+                    <div class="bg-secondary p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <svg class="icon-lg text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.5l8 4.5v9l-8-4.5-8 4.5v-9l8-4.5zM12 6.5L4 11l8 4.5 8-4.5L12 6.5z"></path></svg>
+                        <h3 class="text-xl font-semibold text-primary mb-2">User Experience (UX)</h3>
+                        <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                            <li>User Interview Moderation</li>
+                            <li>Wireframing (Figma proficiency)</li>
+                            <li>User Journey Mapping</li>
+                            <li>Prototyping & Usability Testing</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Area 5: Testing Skills & Tools -->
+                    <div class="bg-secondary p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <!-- Reusing an appropriate icon - perhaps one for quality/checking -->
+                        <svg class="icon-lg text-accent mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5h6"></path></svg>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Testing Experience</h3>
+                        <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                            <li>Manual & API Testing (PostMan Tool)</li>
+                            <li>Test Case/Suite Creation (Excel)</li>
+                            <li>Agile Methodologies: Scrum, sprint planning, retrospectives</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Certifications Section (NEW) -->
+        <section id="certifications" class="py-16 md:py-20 bg-secondary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-10 border-b-2 border-accent inline-block pb-1">Key Certifications</h2>
+                <p class="text-lg text-gray-500 text-center max-w-2xl mx-auto mb-12">
+                    Formal training that bridges my technical background with strategic product leadership principles.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+                    <!-- Certification 1: Product Management -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-accent hover:shadow-2xl transition duration-300">
+                        <svg class="icon-lg text-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2h-3v-4h3z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-bold text-primary mb-1">Product Management Certified</h3>
+                        <p class="text-accent font-semibold mb-2">IIT Patna - Product Manager and Agentic AI - In Progress</p>
+                        <p class="text-gray-600 text-sm">Focuses on product market fit, strategy, roadmapping, and Go-to-Market planning.</p>
+                        <!-- Optional: Add a link to the certificate -->
+                        
+                    </div>
+
+                    <!-- Certification 2: Agile/Scrum -->
+                    <div class="bg-white p-6 rounded-xl shadow-xl border-t-4 border-accent hover:shadow-2xl transition duration-300">
+                        <svg class="icon-lg text-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        <h3 class="text-xl font-bold text-primary mb-1">Scrum Master (CSM/PSM Equivalent)</h3>
+                        <p class="text-accent font-semibold mb-2">Scrum Alliance / Udemy</p>
+                        <p class="text-gray-600 text-sm">Deep understanding of the Scrum framework, roles, artifacts, and events, optimizing team velocity.</p>
+                        
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact Section (Now Section 7) -->
+        <section id="contact" class="py-16 md:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-primary mb-4">Let's Connect and Build Something Great.</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    I'm actively seeking entry-level Product Manager roles where I can apply my analytical skills and passion for user-centric design.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <!-- Email Button (Replace with your email) -->
+                    <a href="mailto:surya.tejaswi27@gmail.com" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-white bg-accent hover:bg-emerald-600 shadow-lg transition duration-300">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 10H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v10a2 2 0 01-2 2z"></path></svg>
+                        Email Me: surya.tejaswi27@gmail.com
+                    </a>
+
+                    <!-- LinkedIn Button (Replace with your LinkedIn URL) -->
+                    <a href="https://www.linkedin.com/in/surya-tejaswi-bhagavathula-b30209138/" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-accent text-base font-medium rounded-full text-accent bg-white hover:bg-emerald-50 transition duration-300">
+                        <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764 0-.974.784-1.764 1.75-1.764s1.75.79 1.75 1.764c0 .974-.784 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.528-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.775 7 2.457v6.778z"/></svg>
+                        View LinkedIn Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal 1: Nike SNKRS Full Case Study Details -->
+    <div id="snkrs-modal" class="fixed inset-0 bg-primary bg-opacity-90 z-[100] hidden overflow-y-auto p-4 md:p-10">
+        <div class="bg-white rounded-xl shadow-2xl max-w-4xl mx-auto my-8">
+            <!-- Close Button -->
+            <div class="flex justify-end p-4">
+                <button data-close-modal="snkrs-modal" class="text-gray-500 hover:text-gray-900 transition duration-150">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            
+            <!-- Modal Content -->
+            <div class="p-6 md:p-10 space-y-8">
+                <h2 class="text-4xl font-extrabold text-accent border-b pb-2">Case Study 1: Nike SNKRS App Turnaround Portfolio</h2>
+                <p class="text-lg text-gray-600">A structured approach to restoring reliability and fairness during high-demand sneaker drops.</p>
+
+                <!-- 1. Problem Statement & Assumptions -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">1. Problem & Hypothesis</h3>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <p class="font-semibold text-red-600 mb-2">Problem Statement</p>
+                        <p class="text-gray-700 border-l-4 border-red-400 pl-3">Nike’s SNKRS app faced significant failures during high-demand sneaker drops, including app crashes, checkout errors, and unfair purchase experiences. These issues caused customer frustration, missed sales, and erosion of brand loyalty.</p>
+                    </div>
+                    <div class="mt-4">
+                        <p class="font-semibold text-primary mb-1">Key Assumptions</p>
+                        <ul class="list-disc list-inside ml-4 text-gray-700">
+                            <li>Technical infrastructure can support traffic spikes with investment.</li>
+                            <li>Users value fairness and transparency in drop access.</li>
+                            <li>Simplified checkout will reduce abandoned purchases.</li>
+                            <li>Enhanced communication improves user engagement.</li>
+                            <li>Loyalty programs deepen repeat usage and brand affinity.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. User Context -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">2. User Context: Persona & Job to Be Done (JTBD)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                            <p class="font-semibold text-blue-800 mb-1">User Persona: Jake Williams</p>
+                            <p class="text-sm">24, college student and sneaker enthusiast. Values exclusivity, authenticity, and social sneaker culture. Seeks timely notifications, seamless purchase, and fair access.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                            <p class="font-semibold text-blue-800 mb-1">Job To Be Done (JTBD)</p>
+                            <p class="italic text-sm">"When trying to buy limited-edition sneakers, help me access and purchase fairly and quickly, so I don’t miss out."</p>
+                            <p class="italic text-sm mt-1">"When checking out during drops, help me complete payment smoothly without errors, so I feel confident in my purchase."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Customer Journey Map -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">3. Customer Journey Map: Friction Analysis</h3>
+                    <div class="space-y-3 border-l-4 border-yellow-400 pl-4">
+                        <div class="p-2 bg-yellow-100 rounded-md shadow-sm">
+                            <span class="font-medium text-primary">Awareness (Excited)</span>
+                            <span class="text-red-700 text-sm block">Friction: Delayed or unclear notifications.</span>
+                        </div>
+                        <div class="p-2 bg-yellow-100 rounded-md shadow-sm">
+                            <span class="font-medium text-primary">App Launch & Browse (Hopeful)</span>
+                            <span class="text-red-700 text-sm block">Friction: App freezes or slow loading.</span>
+                        </div>
+                        <div class="p-2 bg-yellow-100 rounded-md shadow-sm">
+                            <span class="font-medium text-primary">Drop Participation (Anxious)</span>
+                            <span class="text-red-700 text-sm block">Friction: Connection errors, crashes, unfair access (bot prevention failure).</span>
+                        </div>
+                        <div class="p-2 bg-yellow-100 rounded-md shadow-sm">
+                            <span class="font-medium text-primary">Checkout (Focused)</span>
+                            <span class="text-red-700 text-sm block">Friction: Payment failures, slow response.</span>
+                        </div>
+                        <div class="p-2 bg-yellow-100 rounded-md shadow-sm">
+                            <span class="font-medium text-primary">Confirmation (Anxious/Relieved)</span>
+                            <span class="text-red-700 text-sm block">Friction: Delayed confirmation.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Turnaround Strategy & Prioritization -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">4. Turnaround Strategy & MVP Definition</h3>
+                    
+                    <p class="font-semibold text-primary mt-4 mb-2">Strategy Pillars</p>
+                    <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                        <li>**Technical Stabilization:** Infrastructure upgrades and virtual queue system.</li>
+                        <li>**User Experience:** Improved checkout, instant order confirmations, and notification system.</li>
+                        <li>**Support & Engagement:** Dedicated support, community building, loyalty rewards.</li>
+                    </ul>
+
+                    <p class="font-semibold text-primary mt-4 mb-2">MoSCoW Prioritization</p>
+                    <div class="space-y-1 text-sm bg-accent/5 p-3 rounded-lg border border-accent/20">
+                        <p><span class="font-bold text-green-700">Must Have:</span> App stability, virtual queue system, checkout process, instant confirmations.</p>
+                        <p><span class="font-bold text-yellow-700">Should Have:</span> Notification improvements, customer support, general UX improvements.</p>
+                        <p><span class="font-bold text-blue-700">Could Have:</span> Educational content, loyalty programs, influencer tie-ins.</p>
+                    </div>
+
+                    <p class="font-semibold text-primary mt-4 mb-2">Virtual Queue Implementation Goals</p>
+                    <ul class="list-disc list-inside ml-4 text-gray-700 text-sm">
+                        <li>Fair queue assignment with timestamps.</li>
+                        <li>Real-time queue position and wait time display.</li>
+                        <li>Bot prevention and timed purchase windows.</li>
+                        <li>Transparent user communication during the wait.</li>
+                    </ul>
+                </div>
+                
+                <!-- 5. Roadmap (RICE-Based) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">5. RICE-Based Roadmap Overview</h3>
+                    <p class="text-gray-600 mb-3">Initiatives are prioritized based on RICE (Reach x Impact x Confidence / Effort).</p>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200 shadow-lg rounded-lg">
+                            <thead>
+                                <tr class="bg-primary text-white">
+                                    <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider rounded-tl-lg">Initiative</th>
+                                    <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">RICE Score</th>
+                                    <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider rounded-tr-lg">Phase</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                                <tr class="bg-green-50">
+                                    <td class="px-3 py-2 whitespace-nowrap font-semibold">Simplified checkout</td>
+                                    <td class="px-3 py-2 whitespace-nowrap font-bold text-accent">17000</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 1 (0-3 months)</td>
+                                </tr>
+                                <tr class="bg-green-50">
+                                    <td class="px-3 py-2 whitespace-nowrap font-semibold">Backend stability</td>
+                                    <td class="px-3 py-2 whitespace-nowrap font-bold text-accent">13500</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 1 (0-3 months)</td>
+                                </tr>
+                                <tr class="bg-green-50">
+                                    <td class="px-3 py-2 whitespace-nowrap font-semibold">Virtual queue system</td>
+                                    <td class="px-3 py-2 whitespace-nowrap font-bold text-accent">10880</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 1 (0-3 months)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-3 py-2 whitespace-nowrap">Immediate confirmation</td>
+                                    <td class="px-3 py-2 whitespace-nowrap text-gray-700">8670</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 1 (0-3 months)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-3 py-2 whitespace-nowrap">Notification improvements</td>
+                                    <td class="px-3 py-2 whitespace-nowrap text-gray-700">1350</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 2 (4-6 months)</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-3 py-2 whitespace-nowrap">Loyalty programs</td>
+                                    <td class="px-3 py-2 whitespace-nowrap text-gray-700">217</td>
+                                    <td class="px-3 py-2 whitespace-nowrap">Phase 3 (7-9 months)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Conclusion/Why it Matters -->
+                <div class="pt-4 border-t border-gray-200">
+                    <h3 class="text-2xl font-bold text-primary mb-2">Validation & Impact</h3>
+                    <p class="text-gray-700">The project was defined to ensure **Problem-Solution Fit**, aligning core user issues (reliability, fairness, communication) with targeted feature development. **Testing** included Qualitative methods (user interviews, usability tests) and Quantitative monitoring (A/B tests, NPS, Drop Failure Rate) to validate success and restore user trust.</p>
+                </div>
+                
+                <div class="text-center pt-4">
+                    <button data-close-modal="snkrs-modal" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-black bg-accent hover:bg-emerald-600 transition duration-300 shadow-md transform hover:scale-105">
+                        Close Details
+                    </button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Quick Trip Planner Full Case Study Details -->
+    <div id="tripplanner-modal" class="fixed inset-0 bg-primary bg-opacity-90 z-[100] hidden overflow-y-auto p-4 md:p-10">
+        <div class="bg-white rounded-xl shadow-2xl max-w-5xl mx-auto my-8">
+            <!-- Close Button -->
+            <div class="flex justify-end p-4">
+                <button data-close-modal="tripplanner-modal" class="text-gray-500 hover:text-gray-900 transition duration-150">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            
+            <!-- Modal Content -->
+            <div class="p-6 md:p-10 space-y-8">
+                <h2 class="text-4xl font-extrabold text-blue-600 border-b pb-2">Case Study 2: Quick Trip Planner (Generative AI)</h2>
+                <p class="text-lg text-gray-600">Building a Gen-Z travel copilot focusing on AI accuracy, speed, and responsible deployment.</p>
+
+                <!-- 1. Defined Goals & Success Metrics -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">1. Defined Goals & Success Metrics</h3>
+                    <div class="bg-blue-50 p-4 rounded-lg">
+                        <p class="font-semibold text-blue-800 mb-2">Goal:</p>
+                        <p class="text-gray-700 border-l-4 border-blue-400 pl-3">To provide a **delightful travel planning experience** for Gen-Z users by generating highly personalized, fast, and spontaneous itineraries.</p>
+                    </div>
+
+                    <div class="mt-6">
+                        <p class="font-semibold text-primary mb-2">Evaluation Metrics (KPIs)</p>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200 shadow-lg rounded-lg">
+                                <thead>
+                                    <tr class="bg-blue-600 text-white">
+                                        <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider rounded-tl-lg">Metric</th>
+                                        <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Definition</th>
+                                        <th class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider rounded-tr-lg">Target</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                                    <tr class="bg-blue-50">
+                                        <td class="px-3 py-2 whitespace-nowrap font-semibold">Side-by-Side (SxS) Win Rate</td>
+                                        <td class="px-3 py-2">The percentage of times the AI itinerary is preferred by human raters over a baseline itinerary.</td>
+                                        <td class="px-3 py-2 whitespace-nowrap font-bold text-blue-600">70% or more</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-3 py-2 whitespace-nowrap font-semibold">Hallucination Rate</td>
+                                        <td class="px-3 py-2">The percentage of generated itineraries containing made-up or factually incorrect information.</td>
+                                        <td class="px-3 py-2 whitespace-nowrap font-bold text-blue-600">Less than 2%</td>
+                                    </tr>
+                                    <tr class="bg-blue-50">
+                                        <td class="px-3 py-2 whitespace-nowrap font-semibold">Latency (First Token)</td>
+                                        <td class="px-3 py-2">The time it takes for the application to respond with the first word of the itinerary.</td>
+                                        <td class="px-3 py-2 whitespace-nowrap font-bold text-blue-600">Under 1.5 seconds</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-3 py-2 whitespace-nowrap font-semibold">Retention</td>
+                                        <td class="px-3 py-2">Tracking user engagement to ensure they return to use the app for future trips (e.g., 7-day return rate).</td>
+                                        <td class="px-3 py-2 whitespace-nowrap font-bold text-blue-600">Ongoing tracking</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. PRD Snapshot: Prioritization & Scope (NEW SECTION) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">2. PRD Snapshot: Prioritization & Scope</h3>
+                    <p class="text-gray-600 mb-4">The Product Requirements Document (PRD) focused on defining MVP scope and managing the dual risks of AI safety and user latency.</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- RICE Prioritization Highlight -->
+                        <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-300">
+                            <p class="font-semibold text-yellow-800 mb-1">RICE Score Highlight (MVP Focus)</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Core Feature (Itinerary Generation):** Highest Impact/Confidence (Must Have).</li>
+                                <li>**User Customization (Budget/Travelers):** Prioritized as crucial for Gen-Z personalization (Should Have).</li>
+                                <li>**Continuous Feedback Loop (Thumbs Up/Down):** Prioritized high for continuous model training and alignment.</li>
+                            </ul>
+                        </div>
+                        <!-- Technical Scope Highlight -->
+                        <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-300">
+                            <p class="font-semibold text-yellow-800 mb-1">Scope Constraints & Dependencies</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Dependency:** Real-time POI data access requires $99.9\%$ uptime from new database API.</li>
+                                <li>**MVP Definition:** Focused on itinerary generation and basic filtering, deferring in-app booking/commerce to V2.</li>
+                                <li>**Constraint:** Must be backwards-compatible with mobile OS released in last $24$ months.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 3. Technical Decision: Fine-Tuning Justification -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">3. Technical Decision: Fine-Tuning Justification</h3>
+                    <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 space-y-2">
+                        <p class="font-semibold text-primary">Approach: Fine-Tuning (e.g., LoRA) on a foundational LLM.</p>
+                        <ul class="list-disc list-inside ml-4 text-gray-700 text-sm">
+                            <li>**Domain Expertise:** Fine-tuning teaches the model to prioritize authentic experiences, budget-friendly options, and unique local recommendations specific to travel.</li>
+                            <li>**Efficiency:** It saves significant cost and time compared to training a model from scratch, allowing for focused resource allocation.</li>
+                            <li>**Control:** Fine-tuning on a curated dataset provides control over output style, essential for maintaining the target tone and adhering to safety guardrails.</li>
+                            </ul>
+                    </div>
+                </div>
+
+                <!-- 4. Data Strategy & Tokenization -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">4. Data Strategy & Tokenization</h3>
+                    <p class="font-semibold text-primary mb-1">Data Sources & Curation:</p>
+                    <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                        <li>Curate high-quality, diverse datasets from **travel blogs, forums (e.g., Reddit)**, and **Points of Interest (POIs) databases**.</li>
+                        <li>Implement rigorous safety filters and an ethical review layer to **remove spam, misinformation, and mitigate bias**.</li>
+                    </ul>
+                    <p class="font-semibold text-primary mt-3 mb-1">Tokenization Choice:</p>
+                    <div class="bg-gray-50 p-3 rounded-lg text-gray-700 text-sm">
+                        **Byte-Pair Encoding (BPE)** is chosen to handle travel-specific terms (e.g., "Goa," "50k," remote village names). BPE efficiently tokenizes specialized vocabulary, which is critical for **improving model accuracy and meeting the &lt;1.5s latency target**.
+                    </div>
+                </div>
+
+                <!-- 5. Responsible AI Guardrails -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">5. Responsible AI Guardrails</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-red-100 p-4 rounded-lg border border-red-300">
+                            <p class="font-semibold text-red-700 mb-1">Safety Guardrail</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm">
+                                <li>Prevent generating recommendations for dangerous, politically unstable, or restricted areas.</li>
+                                <li>Refuse or decline any queries related to illegal activities.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-100 p-4 rounded-lg border border-green-300">
+                            <p class="font-semibold text-green-700 mb-1">Ethical Data Use Guardrail</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm">
+                                <li>Ensure the training dataset is clean and diverse, actively mitigating cultural or demographic biases.</li>
+                                <li>Pre-process data to remove spam, explicit content, or unfair generalizations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Stakeholder Presentation & Alignment (NEW SECTION) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">6. Stakeholder Presentation & Alignment</h3>
+                    <p class="text-gray-600 mb-4">Securing executive buy-in required clear communication of risk mitigation and financial upside to the CEO, CFO, and Head of Engineering.</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Strategic Context & Financials -->
+                        <div class="bg-green-50 p-4 rounded-lg border border-green-300">
+                            <p class="font-semibold text-green-800 mb-1">Strategic Framing & Financials</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Context:** Highlighted the **Competitive Gap** in fast, personalized travel planning.</li>
+                                <li>**Investment Justification:** Presented a **Net Present Value (NPV)** model showing projected returns across $3$ years.</li>
+                                <li>**Goal:** Demonstrated a minimum $5:1$ **ROI** within $18$ months, based on a conservative $1.5\%$ retention increase.</li>
+                            </ul>
+                        </div>
+                        <!-- Risk Mitigation and The Ask -->
+                        <div class="bg-green-50 p-4 rounded-lg border border-green-300">
+                            <p class="font-semibold text-green-800 mb-1">Risk Mitigation and The Ask</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Risk:** Technical Debt & Scope Creep (Mitigation: Dedicated Tech Lead & Design Freeze).</li>
+                                <li>**Risk:** User Fatigue/Mistrust (Mitigation: Aggressive $2\%$ Hallucination Guardrail & A/B testing).</li>
+                                <li>**The Ask:** Approval for $12$-week rollout plan, requiring $2$ dedicated weeks of bandwidth from $3$ engineers and Q$3$ budget approval.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center pt-4 border-t border-gray-200">
+                    <button data-close-modal="tripplanner-modal" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-md transform hover:scale-105">
+                        Close Details
+                    </button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 3: ReelRocket Full Case Study Details (NEW) -->
+    <div id="reelrocket-modal" class="fixed inset-0 bg-primary bg-opacity-90 z-[100] hidden overflow-y-auto p-4 md:p-10">
+        <div class="bg-white rounded-xl shadow-2xl max-w-5xl mx-auto my-8">
+            <!-- Close Button -->
+            <div class="flex justify-end p-4">
+                <button data-close-modal="reelrocket-modal" class="text-gray-500 hover:text-gray-900 transition duration-150">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            
+            <!-- Modal Content -->
+            <div class="p-6 md:p-10 space-y-8">
+                <h2 class="text-4xl font-extrabold text-indigo-600 border-b pb-2">Case Study 3: ReelRocket (AI Reel Coach for Small Business)</h2>
+                <p class="text-lg text-gray-600">Empowering 40M+ solopreneurs in India to grow visibility using AI-generated, localized content.</p>
+
+                <!-- 1. Problem, Solution, and Impact (KEPT) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">1. Problem, Solution, and Core Impact</h3>
+                    <div class="bg-indigo-50 p-4 rounded-lg">
+                        <p class="font-semibold text-indigo-800 mb-2">One-liner Problem:</p>
+                        <p class="text-gray-700 border-l-4 border-indigo-400 pl-3">Small business owners in India lack the time, skill, or confidence to create high-quality Instagram Reels consistently—the most powerful organic growth tool available to them.</p>
+                    </div>
+
+                    <div class="mt-4">
+                        <p class="font-semibold text-primary mb-1">Solution & Key Features (MVP)</p>
+                        <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                            <li>**AI-Powered Scripting:** Generates trending scripts based on user product details.</li>
+                            <li>**Auto-Editing:** Syncs uploaded photos/videos with voiceovers and music automatically—no editing required.</li>
+                            <li>**Localization:** Supports **Hindi, Hinglish, and English** scripts and content suggestions tailored to Indian product categories.</li>
+                            <li>**Scheduling:** Schedules posts for optimal reach and consistency.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. Market Sizing & Financial Potential (KEPT) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">2. Market Sizing & Financial Potential</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white p-4 rounded-lg border border-indigo-200 text-center">
+                            <p class="text-2xl font-bold text-indigo-600">63M</p>
+                            <p class="text-sm text-gray-700">Total MSMEs in India (TAM base)</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg border border-indigo-200 text-center">
+                            <p class="text-2xl font-bold text-indigo-600">2M</p>
+                            <p class="text-sm text-gray-700">Initial Target Market (SAM: Fashion, Beauty, Food, Gifting)</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg border border-indigo-200 text-center">
+                            <p class="text-2xl font-bold text-indigo-600">$\sim\$1.4\text{M}$</p>
+                            <p class="text-sm text-gray-700">Year 1 ARR (SOM goal: $1\%$ of SAM)</p>
+                        </div>
+                    </div>
+                    
+                    <p class="font-semibold text-primary mt-4 mb-2">Monetization Model:</p>
+                    <div class="bg-indigo-50 p-3 rounded-lg text-gray-700 text-sm">
+                        The core features are **free** for up to $5$ reels/month to acquire users. Paid plans (₹$499/\text{month}$) unlock unlimited reels, trend alerts, and direct Instagram publishing, maximizing lifetime value (LTV).
+                    </div>
+                </div>
+
+                <!-- 3. Core User Flow (NEW) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">3. Core User Flow (MVP)</h3>
+                    <ol class="list-decimal list-inside ml-4 text-gray-700 text-sm space-y-2 border-l-4 border-indigo-400 pl-4 py-2 bg-indigo-50 rounded-lg">
+                        <li class="font-semibold text-indigo-800">Onboarding & Business Setup (First Time)</li>
+                        <p class="text-gray-600 mt-1 mb-2">User signs in and inputs basic business category (e.g., "Handmade Jewelry").</p>
+                        
+                        <li class="font-semibold text-indigo-800">Product/Idea Input</li>
+                        <p class="text-gray-600 mt-1 mb-2">User uploads product photo(s) and provides a short product description (e.g., "Silver necklace with blue stone").</p>
+                        
+                        <li class="font-semibold text-indigo-800">Goal & Language Selection</li>
+                        <p class="text-gray-600 mt-1 mb-2">User selects Reel Goal ("Drive Sales") and Language/Tone ("Hinglish - Witty").</p>
+                        
+                        <li class="font-semibold text-indigo-800">AI Generation & Draft Review (The Magic)</li>
+                        <p class="text-gray-600 mt-1 mb-2">ReelRocket generates **3 draft scripts** and auto-syncs the provided media to the best-fit trending audio track.</p>
+                        
+                        <li class="font-semibold text-indigo-800">Final Edit & Publish</li>
+                        <p class="text-gray-600 mt-1 mb-2">User makes minor text tweaks (optional), previews the result, and taps **"Publish to Instagram"** or schedules it.</p>
+                    </ol>
+                </div>
+
+                <!-- 4. Low-Fidelity Wireframes (NEW) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">4. Low-Fidelity Wireframes (Key Screens)</h3>
+                    <p class="text-gray-600 mb-4">Focusing on a simple, task-oriented flow to minimize friction for non-technical business owners.</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Screen 1: Product Input Screen -->
+                        <div class="bg-white p-4 rounded-lg border border-gray-300 shadow-md">
+                            <p class="font-semibold text-primary mb-2">Screen 1: Product Input (Mobile)</p>
+                            <pre class="bg-gray-100 p-3 text-xs overflow-auto rounded-md border border-gray-200">
++---------------------------------+
+| ReelRocket |  [Profile Icon]     |
++---------------------------------+
+| Step 1/3: Tell us about your product |
++---------------------------------+
+| [ Large Drag/Drop Area for Media] |
+|                                 |
+|   Upload Photos/Videos (Max 5)  |
++---------------------------------+
+| Product Name/Description Input  |
+| ------------------------------- |
+| Goal Dropdown: [ Drive Sales  v ]|
+| Category Dropdown: [ Jewelry  v ]|
++---------------------------------+
+| [ Back ]  [ Next: Generate Drafts ]
++---------------------------------+
+                            </pre>
+                            <p class="text-gray-600 text-sm mt-2">**Purpose:** Quickly capture essential inputs (media, description) needed for AI prompting.</p>
+                        </div>
+
+                        <!-- Screen 2: Review & Publish Screen -->
+                        <div class="bg-white p-4 rounded-lg border border-gray-300 shadow-md">
+                            <p class="font-semibold text-primary mb-2">Screen 2: Review & Publish (Mobile)</p>
+                            <pre class="bg-gray-100 p-3 text-xs overflow-auto rounded-md border border-gray-200">
++---------------------------------
+| [ Back ]   Draft #1 of 3      |
++---------------------------------+
+| [ Large Video Player Preview ]  |
+|                                 |
+|                                 |
++---------------------------------+
+| [ Script Tab (Active)] [ Options Tab ]
+|---------------------------------|
+| Caption/Voiceover Text Field    |
+| - AI-generated text is editable |
+| - [Change Audio Button]         |
++---------------------------------+
+| [ Secondary: Save Draft ]       |
+| [ Primary: PUBLISH TO INSTAGRA]
++---------------------------------+
+                            </pre>
+                            <p class="text-gray-600 text-sm mt-2">**Purpose:** Enable final review, minor edits, and seamless fulfillment (publishing).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Success Metrics & Value Proposition (RENAMED FROM 3) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">5. How Success Will Be Measured (KPIs)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-green-50 p-4 rounded-lg border border-green-300">
+                            <p class="font-semibold text-green-800 mb-1">Product Usage & Efficiency Metrics</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Reels Published per User** (Consistency)</li>
+                                <li>**Time Saved** (Target: 8-10 hours/week per user)</li>
+                                <li>**User Retention** over 30 days (Engagement stickiness)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg border border-green-300">
+                            <p class="font-semibold text-green-800 mb-1">Business Impact Metrics</p>
+                            <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                                <li>**Uplift in Instagram Engagement** (Followers, Likes, Shares)</li>
+                                <li>Conversion to Paid Subscription (Freemium conversion rate)</li>
+                                <li>Customer Acquisition Cost (CAC) must be $\text{₹}100$ or less.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Competitive Differentiation & Future Roadmap (RENAMED FROM 4) -->
+                <div>
+                    <h3 class="text-2xl font-bold text-primary mb-3">6. Competitive Differentiation & Future Roadmap</h3>
+                    <p class="font-semibold text-primary mb-1">Why ReelRocket is different from Canva or InShot:</p>
+                    <div class="bg-gray-50 p-3 rounded-lg text-gray-700 text-sm space-y-1 border-l-4 border-indigo-400">
+                        <p><span class="font-bold">Focus:</span> Built for business owners, not designers or editors.</p>
+                        <p><span class="font-bold">Method:</span> It is **AI-first, not template-first**. No editing skills are required from the user.</p>
+                        <p><span class="font-bold">Intelligence:</span> Knows current trends, syncs content, and tailors suggestions to local context (Hindi/Hinglish).</p>
+                    </div>
+
+                    <p class="font-semibold text-primary mt-4 mb-1">What’s Next (V2 Roadmap)</p>
+                    <ul class="list-disc list-inside ml-4 text-gray-700 text-sm space-y-1">
+                        <li>Expand localization to support Tamil, Telugu, and Bengali.</li>
+                        <li>Develop a **WhatsApp-based mini-Reel generator** (critical for Indian commerce).</li>
+                        <li>Integrate **AI-powered analytics** with competitor benchmarking features.</li>
+                        <li>Templates for festivals, product launches, and special offers.</li>
+                    </ul>
+                </div>
+                
+                <div class="text-center pt-4 border-t border-gray-200">
+                    <button data-close-modal="reelrocket-modal" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 shadow-md transform hover:scale-105">
+                        Close Details
+                    </button>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            &copy; <span id="current-year"></span> Surya Tejaswi PM Portfolio. Designed with Tailwind CSS.
+        </div>
+    </footer>
+
+    <script>
+        // Set the current year for the copyright
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Modal Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            // Get all open and close buttons
+            const openSnkrsBtn = document.getElementById('open-snkrs-modal');
+            const openTripplannerBtn = document.getElementById('open-tripplanner-modal');
+            const openReelRocketBtn = document.getElementById('open-reelrocket-modal'); // NEW
+            
+            const closeButtons = document.querySelectorAll('[data-close-modal]');
+            
+            const snkrsModal = document.getElementById('snkrs-modal');
+            const tripplannerModal = document.getElementById('tripplanner-modal');
+            const reelrocketModal = document.getElementById('reelrocket-modal'); // NEW
+
+            /**
+             * Opens a specified modal.
+             * @param {HTMLElement} modalElement The modal element to open.
+             */
+            const openModal = (modalElement) => {
+                modalElement.classList.remove('hidden');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling the background
+            };
+
+            /**
+             * Closes a specified modal.
+             * @param {HTMLElement} modalElement The modal element to close.
+             */
+            const closeModal = (modalElement) => {
+                modalElement.classList.add('hidden');
+                document.body.style.overflow = '';
+            };
+
+            // Event listeners for opening modals
+            if (openSnkrsBtn) openSnkrsBtn.addEventListener('click', () => openModal(snkrsModal));
+            if (openTripplannerBtn) openTripplannerBtn.addEventListener('click', () => openModal(tripplannerModal));
+            if (openReelRocketBtn) openReelRocketBtn.addEventListener('click', () => openModal(reelrocketModal)); // NEW
+
+            // Event listeners for closing modals (using a shared attribute)
+            closeButtons.forEach(button => {
+                const targetId = button.getAttribute('data-close-modal');
+                const targetModal = document.getElementById(targetId);
+                if (targetModal) {
+                    button.addEventListener('click', () => closeModal(targetModal));
+                }
+            });
+
+            // Close modals on escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (!snkrsModal.classList.contains('hidden')) {
+                        closeModal(snkrsModal);
+                    }
+                    if (!tripplannerModal.classList.contains('hidden')) {
+                        closeModal(tripplannerModal);
+                    }
+                    if (!reelrocketModal.classList.contains('hidden')) { // NEW
+                        closeModal(reelrocketModal);
+                    }
+                }
+            });
+
+            // Close modals when clicking outside the content area
+            [snkrsModal, tripplannerModal, reelrocketModal].forEach(modal => { // UPDATED ARRAY
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        closeModal(modal);
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
